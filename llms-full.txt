@@ -3918,7 +3918,7 @@ ER -
 
  Kronos Fusion Energy 
  
- MetroVolt & AEGIS · compact fusion generators on the Kronos breeder-to-burner architecture. 
+ MetroVolt & AEGIS · D–³He fusion generators on the Kronos breeder-to-burner architecture. 
 
 ### Technology
 
